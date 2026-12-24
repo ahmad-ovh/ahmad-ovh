@@ -2,7 +2,7 @@
 
 Software engineer and systems developer studying B.Sc. Software Engineering (Hons.) at Universiti Teknologi Malaysia (UTM), Johor Bahru. Founder & President of the [UTM Coders Association](https://www.utmca.club/) (300+ builders) and a 20× hackathon winner — including AI NXT 2026 Champion and Tencent Cloud Hackathon Shenzhen Global Finals Merit Award.
 
-[Official Profile](https://ahmad.ovh/about) · [Recognition](https://ahmad.ovh/recognition) · [Blog](https://ahmad.ovh/blog) · [LinkedIn](https://www.linkedin.com/in/ahmad-ovh/) · [contact@ahmad.ovh](mailto:contact@ahmad.ovh)
+[Ahmad Suliman](https://ahmad.ovh/about) · [Recognition](https://ahmad.ovh/recognition) · [Blog](https://ahmad.ovh/blog) · [LinkedIn](https://www.linkedin.com/in/ahmad-ovh/) · [contact@ahmad.ovh](mailto:contact@ahmad.ovh)
 
 ## Selected Projects
 
